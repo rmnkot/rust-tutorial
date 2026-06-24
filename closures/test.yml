@@ -1,0 +1,6 @@
+widget:
+  columns:
+    - column: brand_nm
+      hide: false
+    - column: item_nm
+      hide: true
